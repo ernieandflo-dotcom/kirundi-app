@@ -1,0 +1,188 @@
+/* ===== DARK THEME ===== */
+body.dark-theme {
+    --primary: #6d8cff;
+    --primary-light: #8aacff;
+    --primary-dark: #5a75e6;
+    --secondary: #9d4edd;
+    --accent: #ff70a6;
+    --success: #4cd9b2;
+    --warning: #ffd966;
+    --danger: #ff6b8b;
+    --dark: #f8f9fa;
+    --gray-700: #ced4da;
+    --gray-600: #adb5bd;
+    --gray-500: #6c757d;
+    --gray-400: #495057;
+    --gray-300: #343a40;
+    --gray-200: #2b2d42;
+    --gray-100: #1e1e2f;
+    --white: #121212;
+    
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+body.dark-theme .content-area {
+    background: var(--white);
+}
+
+body.dark-theme .lesson-card {
+    background: var(--gray-200);
+    border-color: var(--gray-400);
+}
+
+body.dark-theme .lesson-card.completed {
+    background: linear-gradient(135deg, #1e3a2a, #1a472a);
+}
+
+body.dark-theme .vocab-card {
+    background: var(--gray-200);
+}
+
+body.dark-theme .phrase-category {
+    background: var(--gray-200);
+}
+
+body.dark-theme .grammar-section {
+    background: var(--gray-200);
+}
+
+body.dark-theme .grammar-table {
+    background: var(--gray-300);
+}
+
+body.dark-theme .grammar-table tr:nth-child(even) {
+    background: var(--gray-200);
+}
+
+body.dark-theme .practice-card {
+    background: var(--gray-200);
+}
+
+body.dark-theme .option-btn {
+    background: var(--gray-300);
+    color: var(--gray-700);
+    border-color: var(--gray-400);
+}
+
+body.dark-theme .class-card {
+    background: var(--gray-200);
+}
+
+body.dark-theme .class-example {
+    background: var(--gray-300);
+}
+
+body.dark-theme .app-footer {
+    background: var(--gray-200);
+}
+
+body.dark-theme .daily-phrase {
+    background: var(--gray-300);
+}
+
+body.dark-theme .rule-box {
+    background: #2a2a1e;
+    color: #ffd966;
+    border-color: #665d1e;
+}
+
+/* ===== HIGH CONTRAST THEME ===== */
+body.high-contrast {
+    --primary: #0000ff;
+    --secondary: #800080;
+    --accent: #ff0000;
+    --success: #008000;
+    --warning: #ffff00;
+    --danger: #ff0000;
+    --dark: #000000;
+    --gray-700: #333333;
+    --gray-600: #666666;
+    --gray-500: #999999;
+    --gray-400: #cccccc;
+    --gray-300: #e6e6e6;
+    --gray-200: #f0f0f0;
+    --gray-100: #f8f8f8;
+    --white: #ffffff;
+    
+    background: white;
+}
+
+body.high-contrast .app-header {
+    background: black;
+    color: white;
+}
+
+body.high-contrast .nav-btn.active {
+    background: black;
+    color: white;
+    border: 2px solid white;
+}
+
+body.high-contrast .lesson-card {
+    border: 2px solid black;
+}
+
+body.high-contrast .lesson-card.completed {
+    background: #90ee90;
+    border: 4px solid green;
+}
+
+body.high-contrast .vocab-card {
+    border: 2px solid black;
+}
+
+body.high-contrast button {
+    border: 2px solid black;
+}
+
+/* ===== SEPIA THEME ===== */
+body.sepia-theme {
+    --primary: #8b4513;
+    --secondary: #a0522d;
+    --accent: #cd853f;
+    --dark: #3e2723;
+    --gray-700: #5d4037;
+    --gray-600: #795548;
+    --gray-500: #8d6e63;
+    --gray-400: #bcaaa4;
+    --gray-300: #d7ccc8;
+    --gray-200: #efebe9;
+    --gray-100: #faf0e6;
+    --white: #fff9f0;
+    
+    background: #fdf5e6;
+}
+
+body.sepia-theme .app-header {
+    background: linear-gradient(135deg, #8b4513, #a0522d);
+}
+
+body.sepia-theme .content-area {
+    background: #fff9f0;
+}
+
+/* ===== LARGE TEXT THEME ===== */
+body.large-text {
+    font-size: 1.2rem;
+}
+
+body.large-text h1 {
+    font-size: 3rem;
+}
+
+body.large-text h2 {
+    font-size: 2.2rem;
+}
+
+body.large-text h3 {
+    font-size: 1.8rem;
+}
+
+body.large-text .lesson-card {
+    font-size: 1.1rem;
+}
+
+body.large-text button {
+    font-size: 1.1rem;
+    padding: 12px 24px;
+}

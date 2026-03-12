@@ -1,0 +1,39 @@
+kirundi-app/
+├── index.html                  # Main entry point
+├── manifest.json               # PWA manifest
+├── service-worker.js           # Offline functionality
+├── 404.html                     # GitHub Pages SPA fallback
+├── .nojekyll                    # Prevents Jekyll processing
+│
+├── css/
+│   ├── styles.css               # Main styles
+│   └── themes.css                # Optional themes
+│
+├── js/
+│   ├── app.js                    # Main app logic
+│   ├── data.js                   # All Kirundi lesson data
+│   ├── lessons.js                 # Lesson content
+│   ├── storage.js                 # IndexedDB wrapper
+│   ├── router.js                  # Simple SPA routing
+│   ├── ui.js                      # UI rendering functions
+│   └── utils.js                   # Helper functions
+│
+├── assets/
+│   ├── icons/                     # PWA icons (48x48 to 512x512)
+│   │   ├── icon-48.png
+│   │   ├── icon-72.png
+│   │   ├── icon-96.png
+│   │   ├── icon-128.png
+│   │   ├── icon-192.png
+│   │   └── icon-512.png
+│   │
+│   ├── fonts/                      # Optional custom fonts
+│   └── images/                     # UI images
+│
+├── lib/                            # Third-party libs (minimal)
+│   └── idb.js                      # IndexedDB promises lib
+│
+└── docs/                           # Documentation
+    ├── pronunciation-guide.md
+    ├── grammar-summary.md
+    └── vocabulary-lists.md
